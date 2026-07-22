@@ -9,13 +9,14 @@ env/
 *.egg-info/
 dist/
 
-# Modelos descargados
+# Cache de HuggingFace
 .cache/
-models/
 
-# Archivos de salida de batch processing
-build/*/
-!build/.gitkeep
+# Archivos de entrada (no commiteamos datos)
+data/
+
+# Archivos de salida (generados en batch processing)
+build/
 
 # Logs
 *.log
@@ -33,7 +34,3 @@ Thumbs.db
 # Archivos temporales
 *.tmp
 *.bak
-
-# Archivo comprimido
-*.zip
-app_server.zip
